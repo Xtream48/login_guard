@@ -16,8 +16,12 @@ notification : **« C'était moi »** (whitelist) ou **« Bloquer »**.
 - **Géolocalisation** : [ip-api.com](https://ip-api.com) (gratuit, sans
   clé), désactivable dans les options de l'intégration.
 - **Notification actionnable** : envoyée via le service `notify` de votre
-  choix (compatible `mobile_app` et `html5`), avec deux boutons, + une
-  notification persistante dans l'interface HA en secours.
+  choix (compatible `mobile_app` et `html5`), avec deux boutons natifs
+  (appui long sur mobile pour les voir). Une notification persistante
+  est aussi créée dans l'interface HA, avec les deux mêmes actions sous
+  forme de liens cliquables en un clic (ouverture en nouvel onglet) —
+  liens à usage unique, valables 24h, invalidés dès qu'une des deux
+  actions est utilisée.
 - **Blocage** : s'appuie sur le mécanisme natif de bannissement IP de Home
   Assistant (celui qui écrit `ip_bans.yaml`), donc aucune dépendance
   fragile à un middleware maison. Une IP bloquée se voit couper toute
@@ -26,11 +30,14 @@ notification : **« C'était moi »** (whitelist) ou **« Bloquer »**.
 
 ## Installation
 
-### Via le Marketplace Home Assistant
+### Via le Marketplace Home Assistant (recommandé)
 
-Ajouter ce dépôt comme dépôt personnalisé dans le panneau **Marketplace**
-(`kodehart/login_guard`, catégorie *Intégration*), puis installer et
-redémarrer Home Assistant.
+1. Ouvrir le panneau **Marketplace** (icône boutique dans la barre
+   latérale) — accepter l'avertissement initial si c'est la première
+   utilisation.
+2. Ajouter ce dépôt comme **dépôt personnalisé** : `kodehart/login_guard`,
+   catégorie *Intégration*.
+3. Installer, puis redémarrer Home Assistant.
 
 ### Manuellement
 
