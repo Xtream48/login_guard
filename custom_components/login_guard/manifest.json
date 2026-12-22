@@ -1,0 +1,13 @@
+{
+  "domain": "login_guard",
+  "name": "Login Guard",
+  "version": "1.0.2",
+  "config_flow": true,
+  "integration_type": "service",
+  "dependencies": ["http", "persistent_notification"],
+  "iot_class": "local_push",
+  "codeowners": ["@kodehart"],
+  "documentation": "https://github.com/kodehart/login_guard",
+  "issue_tracker": "https://github.com/kodehart/login_guard/issues",
+  "requirements": []
+}

@@ -1,0 +1,39 @@
+mark_trusted:
+  name: Marquer une IP comme fiable
+  description: >
+    Ajoute l'IP à la liste de confiance : elle ne déclenchera plus d'alerte
+    pour les connexions réussies.
+  fields:
+    ip:
+      name: Adresse IP
+      description: L'adresse IP à approuver.
+      required: true
+      example: "203.0.113.42"
+      selector:
+        text:
+
+block_ip:
+  name: Bloquer une IP
+  description: >
+    Bloque toutes les requêtes HTTP venant de cette IP, révoque les sessions
+    actives associées. Refuse de bloquer une IP privée/locale.
+  fields:
+    ip:
+      name: Adresse IP
+      description: L'adresse IP à bloquer.
+      required: true
+      example: "203.0.113.42"
+      selector:
+        text:
+
+unblock_ip:
+  name: Débloquer une IP
+  description: Retire l'IP de la liste des IP bloquées.
+  fields:
+    ip:
+      name: Adresse IP
+      description: L'adresse IP à débloquer.
+      required: true
+      example: "203.0.113.42"
+      selector:
+        text:
